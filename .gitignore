@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# ZCode Sites
+.zcode-site/
+.zcode-site.json
+
+# Production
+build/
+
+# Environment
+.env
+.env.local
+.env.*local
+
+# Logs
+*.log
+npm-debug.log*
+dev.log
+server.log
+
+# Database
+db/
+*.db
+*.db-journal
+
+# Misc
+.DS_Store
+*.pem
+.idea/
+.vscode/
